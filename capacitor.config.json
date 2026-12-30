@@ -1,8 +1,9 @@
 {
-  "appId": "com.instaradar.app",
-  "appName": "Insta Radar",
+  "appId": "com.example.instaradar",
+  "appName": "InstaRadar",
   "webDir": "public",
   "server": {
-    "androidScheme": "https"
+    "url": "http://127.0.0.1:3000",
+    "cleartext": true
   }
 }
